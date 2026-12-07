@@ -1,6 +1,6 @@
 # The Wheel Journal: política de privacidad
 
-Última actualización: 15 de noviembre de 2026
+Última actualización: 17 de noviembre de 2026
 
 The Wheel Journal (en adelante, "la app") es una bitácora para la estrategia de opciones *The Wheel* que funciona en tu equipo. Esta política explica qué datos maneja y adónde van.
 
@@ -8,7 +8,7 @@ The Wheel Journal (en adelante, "la app") es una bitácora para la estrategia de
 
 - **La app no recopila datos personales.** No tiene cuentas, ni servidor, ni analítica, ni publicidad.
 - **Tus operaciones y notas se guardan solo en tu equipo.**
-- **Única conexión a internet:** consulta en Yahoo Finance precios públicos de los tickers que registras y de tres índices bursátiles (S&P 500, Nasdaq 100 y Dow Jones) para la comparación de Métricas. Solo envía esos símbolos. Se puede apagar.
+- **Única conexión a internet, opcional:** si conectas tu propia cuenta de Alpaca, la app le pide precios de tus tickers, de tus opciones abiertas y de tres ETF (SPY, QQQ y DIA). Sin tu cuenta, la app no se conecta a internet.
 
 ## Datos que guardas en la app
 
@@ -16,11 +16,12 @@ Las operaciones, los montos, las notas, el ánimo, las etiquetas, las cuentas y 
 
 ## Conexión a internet: precios de mercado
 
-Para mostrar el precio de tus acciones, la app consulta a **Yahoo Finance** (`query1.finance.yahoo.com`) el precio de los tickers con un ciclo abierto: al abrirla, cada 10 minutos y cada minuto mientras está abierta la pantalla Posiciones.
+Los precios son opcionales. Para verlos, conectas en Ajustes → Precios de mercado tu propia cuenta de **Alpaca** (`data.alpaca.markets`), con las claves de API que generas en su panel. Se recomienda una cuenta paper, que no usa dinero real. Con la cuenta conectada, la app pide los precios de los tickers con un ciclo abierto al abrirse, cada 10 minutos y cada minuto mientras está abierta la pantalla Posiciones; los dividendos y el historial de SPY, QQQ y DIA, como mucho una vez al día.
 
-- **Qué se envía:** solo el **símbolo** del ticker (por ejemplo, `KO`). Nunca montos, cantidades, operaciones, notas ni datos tuyos.
-- **Qué recibe Yahoo:** como en cualquier conexión a internet, Yahoo recibe la dirección IP de tu conexión y el símbolo consultado. Lo que Yahoo hace con esa información se rige por su propia política de privacidad.
-- **Cómo apagarlo:** en Ajustes → Precios de mercado. Apagado, la app no se conecta a internet.
+- **Qué se envía:** los **símbolos** consultados (por ejemplo, `KO` o el de un contrato de opción) y tus claves de Alpaca, que identifican tu cuenta ante Alpaca. Nunca montos, cantidades, operaciones, notas ni otros datos tuyos.
+- **Dónde quedan tus claves:** solo en tu equipo, en el Administrador de credenciales de Windows. No pasan por ningún servidor nuestro, no van en las copias de respaldo ni en el CSV, y la app solo las usa para leer datos de mercado, nunca para operar.
+- **Qué recibe Alpaca:** como en cualquier conexión a internet, la dirección IP de tu conexión, tu cuenta (por las claves) y los símbolos consultados. Lo que Alpaca hace con esa información se rige por su propia política de privacidad. The Wheel Journal no está afiliada a Alpaca.
+- **Cómo apagarlo:** en Ajustes → Precios de mercado → Desconectar. Las claves se borran de tu equipo y la app deja de conectarse a internet.
 
 ## Lo que la app no hace
 

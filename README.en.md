@@ -20,7 +20,8 @@ If you installed an earlier version with an `.exe` or `.msi` installer (up to 0.
 
 - **Records every trade of the wheel:** selling puts and calls, assignment, expiration, called away, rolls, early closes and buying or selling shares, with a preview before saving.
 - **Calculates per cycle:** adjusted cost, break-even, accumulated premium, maximum profit, annualized return and how much you're up or down.
-- **Fetches market prices:** shows how you're doing at today's price, the distance to the strike of each option and dividends. The Holdings screen brings together your shares and contracts, with prices updated every minute.
+- **Fetches market prices:** shows how you're doing at today's price, the distance to the strike of each option, what each option is worth today and dividends. The Holdings screen brings together your shares, contracts and LEAPs, with prices updated every minute.
+- **Helps you manage each option:** buckets with your own rules and colors, % of premium captured, explained Greeks, what happens if the stock moves and roll options with the net credit.
 - **Shows your capital**, available and committed, and your results for the month, the year or your whole history.
 - **Warns you about expirations** week by week, with the collateral each one releases.
 - **Keeps a journal** with a calendar, plus the reason, mood and tags of each trade. You can edit or delete entries, including a whole roll.
@@ -29,7 +30,7 @@ If you installed an earlier version with an `.exe` or `.msi` installer (up to 0.
 
 ## Your data
 
-- **Only on your computer:** the app has no server and no accounts. It only connects to the internet to fetch public prices for your tickers and three stock indices from Yahoo Finance (it sends the symbols, nothing else), and that can be turned off in Settings.
+- **Only on your computer:** the app has no server and no accounts of its own. Prices are optional: if you connect your Alpaca account (free; a paper account works), the app asks it for prices of your tickers, your options and three ETFs. Your keys stay only on your computer, and you can disconnect in Settings.
 - **Backups:** one is made each day when you open the app (the 10 most recent are kept), and you can also create and restore backups from Settings.
 - **When you uninstall:** Windows deletes the app's data. If you want to keep it, export a CSV or save a backup first.
 

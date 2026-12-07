@@ -20,7 +20,8 @@ Si instalaste una versión anterior con un instalador `.exe` o `.msi` (hasta la 
 
 - **Registra cada operación de la rueda:** venta de puts y calls, asignación, vencimiento, called away, roll, cierre anticipado y compra o venta de acciones, con una vista previa antes de guardar.
 - **Calcula por ciclo:** costo ajustado, punto de equilibrio, prima acumulada, ganancia máxima, rendimiento anualizado y cuánto llevas ganado o perdido.
-- **Consulta precios de mercado:** muestra cómo vas con el precio de hoy, la distancia al strike de cada opción y los dividendos. La pantalla Posiciones reúne tus acciones y contratos con el precio actualizado cada minuto.
+- **Consulta precios de mercado:** muestra cómo vas con el precio de hoy, la distancia al strike de cada opción, cuánto vale hoy cada opción y los dividendos. La pantalla Posiciones reúne tus acciones, contratos y LEAPs con el precio actualizado cada minuto.
+- **Te ayuda a gestionar cada opción:** buckets con tus propias reglas y colores, % de prima capturado, griegas explicadas, qué pasa si la acción se mueve y opciones para rolar con el crédito neto.
 - **Muestra tu capital** disponible y comprometido, y tus resultados del mes, del año o de todo el historial.
 - **Te avisa de los vencimientos** semana a semana, con el colateral que libera cada una.
 - **Lleva una bitácora** con calendario, motivo, ánimo y etiquetas de cada operación. Puedes editar o eliminar movimientos, incluido un roll completo.
@@ -29,7 +30,7 @@ Si instalaste una versión anterior con un instalador `.exe` o `.msi` (hasta la 
 
 ## Tus datos
 
-- **Solo en tu equipo:** la app no tiene servidor ni cuentas. Solo se conecta a internet para consultar en Yahoo Finance precios públicos de tus tickers y de tres índices bursátiles (envía los símbolos, nada más), y se puede apagar en Ajustes.
+- **Solo en tu equipo:** la app no tiene servidor ni cuentas propias. Los precios son opcionales: si conectas tu cuenta de Alpaca (gratis, sirve una cuenta paper), la app le pide precios de tus tickers, tus opciones y tres ETF. Tus claves quedan solo en tu equipo, y la conexión se quita en Ajustes.
 - **Copias de respaldo:** se hace una al día al abrir la app (se guardan las 10 más recientes), y también puedes crear y restaurar copias desde Ajustes.
 - **Al desinstalar:** Windows borra los datos de la app. Si quieres conservarlos, exporta un CSV o guarda una copia de respaldo antes.
 
